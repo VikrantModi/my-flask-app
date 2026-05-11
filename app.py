@@ -8,7 +8,7 @@ def home():
 
 @app.route("/login")
 def login():
-    return "You are in the login page"
+    return "You are in the login page
 
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000)
